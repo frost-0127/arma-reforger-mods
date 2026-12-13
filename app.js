@@ -34,6 +34,20 @@
     } catch { return ""; }
   }
 
+  // Solo se permiten fichas de la Workshop oficial de Arma Reforger.
+  // Cualquier URL externa (incluida Steam Workshop) se descarta.
+  function officialWorkshopUrl(value) {
+    try {
+      const url = new URL(value);
+      if (url.protocol !== "https:" || url.hostname !== "reforger.armaplatform.com" || !url.pathname.startsWith("/workshop/")) {
+        return "https://reforger.armaplatform.com/workshop";
+      }
+      return url.href;
+    } catch {
+      return "https://reforger.armaplatform.com/workshop";
+    }
+  }
+
   function card(mod) {
     const article = document.createElement("article");
     article.className = "mod-card";
@@ -82,7 +96,7 @@
     date.textContent = mod.date || "SIN FECHA";
     const link = document.createElement("a");
     link.className = "workshop-link";
-    link.href = safeExternalUrl(mod.workshop || "") || "https://reforger.armaplatform.com/workshop";
+    link.href = officialWorkshopUrl(mod.workshop || "");
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     link.textContent = "VER EN WORKSHOP ↗";
