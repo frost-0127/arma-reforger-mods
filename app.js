@@ -82,7 +82,7 @@
     date.textContent = mod.date || "SIN FECHA";
     const link = document.createElement("a");
     link.className = "workshop-link";
-    link.href = safeExternalUrl(mod.workshop || "") || "https://steamcommunity.com/workshop/browse/?appid=1874880";
+    link.href = safeExternalUrl(mod.workshop || "") || "https://reforger.armaplatform.com/workshop";
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     link.textContent = "VER EN WORKSHOP ↗";
