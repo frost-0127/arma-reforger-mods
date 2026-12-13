@@ -19,7 +19,7 @@ Edita el archivo `mods.js` y agrega un objeto dentro del arreglo `window.MODS`:
   author: "Autor",
   description: "Qué hace el mod y qué te pareció.",
   image: "https://enlace-a-la-imagen.jpg",
-  workshop: "https://steamcommunity.com/sharedfiles/filedetails/?id=ID_DEL_MOD",
+  workshop: "https://reforger.armaplatform.com/workshop/ID-NombreDelMod",
   tested: true,
   date: "2026-12-12",
   tags: ["armas", "realismo"]
@@ -28,7 +28,7 @@ Edita el archivo `mods.js` y agrega un objeto dentro del arreglo `window.MODS`:
 
 Categorías sugeridas: ARMAS, VEHÍCULOS, UNIFORMES, MAPAS, SONIDOS, EQUIPO y OTROS.
 
-Usa enlaces públicos y directos de imágenes. El botón de cada tarjeta abre la publicación original del mod en Steam Workshop.
+Usa enlaces públicos y directos de imágenes. El botón de cada tarjeta abre la publicación original del mod en la Workshop oficial de Arma Reforger.
 
 ## Nota
-FROST MODS es un proyecto comunitario no oficial y no está afiliado con Bohemia Interactive ni Valve.
+FROST MODS es un proyecto comunitario no oficial y no está afiliado con Bohemia Interactive.
