@@ -1,6 +1,17 @@
 // Catálogo FROST MODS. Usa enlaces de la Workshop oficial de Arma Reforger.
 window.MODS = [
   {
+    title: "DCDS Weapons Pack V4",
+    category: "ARMAS",
+    author: "Damian.",
+    description: "Paquete independiente con 26 armas y sus variantes, cargadores, munición, sonidos, animaciones y accesorios compatibles. Incluye opciones para ajustar el daño por calibre y el retroceso desde la configuración del servidor.",
+    image: "https://ar-gcp-cdn.bistudio.com/image/51e8/2af6559f4d2a889f4e6132459ba339fad2c12b95df3bd5b505aa7bfa02ed/40945.jpg",
+    workshop: "https://reforger.armaplatform.com/workshop/43BB3562163B8566-DCDSWeaponsPackV4",
+    tested: false,
+    date: "2026-12-13",
+    tags: ["armas", "rifles", "pistolas", "escopetas", "munición", "accesorios", "DCDS"]
+  },
+  {
     title: "ACM Buzz Saw",
     category: "EQUIPO",
     author: "ACM_Achilles",
