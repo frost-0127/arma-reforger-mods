@@ -1,6 +1,18 @@
 // Catálogo FROST MODS. Usa enlaces de la Workshop oficial de Arma Reforger.
 window.MODS = [
   {
+    title: "ACM MH-6J",
+    category: "VEHÍCULOS",
+    author: "ACM_Achilles",
+    description: "Helicóptero ligero de ataque Little Bird, rápido y equipado para apoyo aéreo cercano. Incluye pantallas MFD plegables funcionales, instrumentos de cabina operativos, alimentación de munición en los cañones y sistema de inserción rápida por cuerda ACM R.I.D.E.",
+    image: "https://ar-gcp-cdn.bistudio.com/image/46da/e7ec829703519fba68dd689b7b6902bdddabe0c04224f356fb355936a694/185032.jpg",
+    workshop: "https://reforger.armaplatform.com/workshop/6A621C15B198C1BA-ACMMH-6J",
+    tested: false,
+    date: "2026-12-14",
+    tags: ["helicóptero", "Little Bird", "MH-6J", "ACM", "vehículos", "apoyo aéreo"]
+  },
+
+  {
     title: "DCDS Weapons Pack V4",
     category: "ARMAS",
     author: "Damian.",
