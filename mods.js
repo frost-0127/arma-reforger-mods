@@ -5,7 +5,7 @@ window.MODS = [
     category: "VEHÍCULOS",
     author: "ACM_Achilles",
     description: "Camión táctico Oshkosh MK23 MTVR 6×6, diseñado para transporte de suministros, movimiento de tropas y convoyes logísticos.",
-    image: "",
+    image: "https://ar-gcp-cdn.bistudio.com/image/98a4/cb0a082765cb31745206457133477dfce8d897b15e5e09735119a1ee9fdb/188767.jpg",
     workshop: "https://reforger.armaplatform.com/workshop/43FC1A6F7E6E03F5-ACMMK23",
     tested: false,
     date: "2026-12-15",
