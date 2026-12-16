@@ -38,7 +38,7 @@ window.MODS = [
     category: "VEHÍCULOS",
     author: "Autor no indicado",
     description: "Vehículo ACM MV850. Consulta la ficha oficial de Workshop para sus especificaciones y características.",
-    image: "",
+    image: "https://ar-gcp-cdn.bistudio.com/image/2a22/49245e4540914ade93d14d5c6d44b22734f078aeb75b15d6e784ef028524/178407.jpg",
     workshop: "https://reforger.armaplatform.com/workshop/7046D1CC23981830-ACMMV850",
     tested: false,
     date: "2026-12-15",
