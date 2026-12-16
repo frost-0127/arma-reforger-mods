@@ -16,7 +16,7 @@ window.MODS = [
     category: "VEHÍCULOS",
     author: "ACM_Achilles",
     description: "Vehículo táctico ligero ACM DAGOR con variantes de ruedas y orugas, pensado para movilidad táctica, reconocimiento, transporte de tropas y terrenos difíciles.",
-    image: "",
+    image: "https://ar-gcp-cdn.bistudio.com/image/ee3a/18591942714729dbabf8b355dc6e8e03cfd388dea90fe79ad06a8006cd3f/336053.jpg",
     workshop: "https://reforger.armaplatform.com/workshop/F08813D49C00568A-ACMDagor",
     tested: false,
     date: "2026-12-15",
