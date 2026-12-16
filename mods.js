@@ -27,7 +27,7 @@ window.MODS = [
     category: "VEHÍCULOS",
     author: "Autor no indicado",
     description: "Vehículo todoterreno Can-Am Maverick X3 MAX. Consulta la ficha oficial para detalles de configuración y contenido.",
-    image: "",
+    image: "https://ar-gcp-cdn.bistudio.com/image/f940/63fb5632c017944315d9cd76ad74d894a78610985318d6a3174c21bdc66f/174779.jpg",
     workshop: "https://reforger.armaplatform.com/workshop/7CA4A3C1D0F5E201-ACMCan-AmMaverickX3MAX",
     tested: false,
     date: "2026-12-15",
