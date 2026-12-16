@@ -1,6 +1,61 @@
 // Catálogo FROST MODS. Usa enlaces de la Workshop oficial de Arma Reforger.
 window.MODS = [
   {
+    title: "ACM MK23",
+    category: "VEHÍCULOS",
+    author: "ACM_Achilles",
+    description: "Camión táctico Oshkosh MK23 MTVR 6×6, diseñado para transporte de suministros, movimiento de tropas y convoyes logísticos.",
+    image: "",
+    workshop: "https://reforger.armaplatform.com/workshop/43FC1A6F7E6E03F5-ACMMK23",
+    tested: false,
+    date: "2026-12-15",
+    tags: ["camión","6x6","logística","transporte","ACM"]
+  },
+  {
+    title: "ACM Dagor",
+    category: "VEHÍCULOS",
+    author: "ACM_Achilles",
+    description: "Vehículo táctico ligero ACM DAGOR con variantes de ruedas y orugas, pensado para movilidad táctica, reconocimiento, transporte de tropas y terrenos difíciles.",
+    image: "",
+    workshop: "https://reforger.armaplatform.com/workshop/F08813D49C00568A-ACMDagor",
+    tested: false,
+    date: "2026-12-15",
+    tags: ["DAGOR","vehículo táctico","reconocimiento","transporte","ACM"]
+  },
+  {
+    title: "ACM Can-Am Maverick X3 MAX",
+    category: "VEHÍCULOS",
+    author: "Autor no indicado",
+    description: "Vehículo todoterreno Can-Am Maverick X3 MAX. Consulta la ficha oficial para detalles de configuración y contenido.",
+    image: "",
+    workshop: "https://reforger.armaplatform.com/workshop/7CA4A3C1D0F5E201-ACMCan-AmMaverickX3MAX",
+    tested: false,
+    date: "2026-12-15",
+    tags: ["Can-Am","Maverick","X3 MAX","UTV","todoterreno"]
+  },
+  {
+    title: "ACM MV850",
+    category: "VEHÍCULOS",
+    author: "Autor no indicado",
+    description: "Vehículo ACM MV850. Consulta la ficha oficial de Workshop para sus especificaciones y características.",
+    image: "",
+    workshop: "https://reforger.armaplatform.com/workshop/7046D1CC23981830-ACMMV850",
+    tested: false,
+    date: "2026-12-15",
+    tags: ["MV850","vehículo","ACM"]
+  },
+  {
+    title: "ACM ATV 6x6",
+    category: "VEHÍCULOS",
+    author: "Autor no indicado",
+    description: "Vehículo todoterreno ATV 6×6 de ACM. Consulta la ficha oficial para conocer sus características y capacidades.",
+    image: "",
+    workshop: "https://reforger.armaplatform.com/workshop/135073CAB6C2A01D-ACMATV6x6",
+    tested: false,
+    date: "2026-12-15",
+    tags: ["ATV","6x6","todoterreno","ACM"]
+  },
+  {
     title: "ACM MH-6J",
     category: "VEHÍCULOS",
     author: "ACM_Achilles",
