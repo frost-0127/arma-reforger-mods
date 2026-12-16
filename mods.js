@@ -49,7 +49,7 @@ window.MODS = [
     category: "VEHÍCULOS",
     author: "Autor no indicado",
     description: "Vehículo todoterreno ATV 6×6 de ACM. Consulta la ficha oficial para conocer sus características y capacidades.",
-    image: "",
+    image: "https://ar-gcp-cdn.bistudio.com/image/40fe/c33d459a2dc3f7257978134bd32e443e42418f3b3b3a864b9152a932f1ec/171993.jpg",
     workshop: "https://reforger.armaplatform.com/workshop/135073CAB6C2A01D-ACMATV6x6",
     tested: false,
     date: "2026-12-15",
