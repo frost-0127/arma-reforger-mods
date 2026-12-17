@@ -54,7 +54,7 @@
 
     const media = document.createElement("div");
     media.className = "mod-image";
-    const imageUrl = safeExternalUrl(mod.image || "");
+    const imageUrl = (typeof mod.image === "string" && /^https:\/\/ar-gcp-cdn\.bistudio\.com\/image\/[A-Za-z0-9/_-]+\.jpg$/.test(mod.image)) ? mod.image : "";
     if (imageUrl) {
       const img = document.createElement("img");
       img.src = imageUrl;
