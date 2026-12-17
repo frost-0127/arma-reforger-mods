@@ -1,5 +1,5 @@
 (() => {
-  const mods = Array.isArray(window.MODS) ? window.MODS : [];
+  const mods = (Array.isArray(window.MODS) ? window.MODS : []).slice().sort((a, b) => (b.date || "").localeCompare(a.date || ""));
   const grid = document.getElementById("modGrid");
   const search = document.getElementById("searchInput");
   const filters = document.getElementById("categoryFilters");
