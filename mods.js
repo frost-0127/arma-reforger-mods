@@ -105,7 +105,7 @@ window.MODS = [
     category: "VEHÍCULOS",
     author: "Autor no indicado",
     description: "Motonieve ACM Snowmobile. Consulta la ficha oficial de Workshop para conocer sus detalles y características.",
-    image: "",
+    image: "https://ar-gcp-cdn.bistudio.com/image/6de7/a3ed6142e10e537000788db0ef28a2d88c8ddaf356ebf58d6ede70aa9dcb/180436.jpg",
     workshop: "https://reforger.armaplatform.com/workshop/ADE2140654F7F6EA-ACMSnowmobile",
     tested: false,
     date: "2026-12-16",
