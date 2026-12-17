@@ -100,7 +100,7 @@ window.MODS = [
     date: "2026-12-12",
     tags: ["mapa", "terreno", "Guizhou", "ACM", "operaciones aéreas"]
   },
-  ,{
+  {
     title: "ACM Snowmobile",
     category: "VEHÍCULOS",
     author: "Autor no indicado",
