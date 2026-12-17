@@ -59,7 +59,9 @@
       const img = document.createElement("img");
       img.src = imageUrl;
       img.alt = mod.title || "Imagen del mod";
-      img.loading = "lazy";
+      img.loading = "eager";
+      img.referrerPolicy = "no-referrer";
+      img.decoding = "async";
       img.onerror = () => { media.innerHTML = '<div class="image-placeholder">FROST</div>'; };
       media.appendChild(img);
     } else {
