@@ -99,5 +99,16 @@ window.MODS = [
     tested: false,
     date: "2026-12-12",
     tags: ["mapa", "terreno", "Guizhou", "ACM", "operaciones aéreas"]
+  },
+  ,{
+    title: "ACM Snowmobile",
+    category: "VEHÍCULOS",
+    author: "Autor no indicado",
+    description: "Motonieve ACM Snowmobile. Consulta la ficha oficial de Workshop para conocer sus detalles y características.",
+    image: "",
+    workshop: "https://reforger.armaplatform.com/workshop/ADE2140654F7F6EA-ACMSnowmobile",
+    tested: false,
+    date: "2026-12-16",
+    tags: ["motonieve","nieve","ACM","vehículo"]
   }
 ];
