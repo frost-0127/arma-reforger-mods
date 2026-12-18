@@ -1,6 +1,17 @@
 // Catálogo FROST MODS. Usa enlaces de la Workshop oficial de Arma Reforger.
 window.MODS = [
   {
+    title: "ACM HMMWV Tracks",
+    category: "VEHÍCULOS",
+    author: "Autor no indicado",
+    description: "Variante del HMMWV equipada con orugas. Consulta la ficha oficial de Workshop para conocer sus detalles y características.",
+    image: "",
+    workshop: "https://reforger.armaplatform.com/workshop/5183079D8DB197BF-ACMHMMWVTracks",
+    tested: false,
+    date: "2026-12-17",
+    tags: ["HMMWV", "orugas", "vehículo", "ACM"]
+  },
+  {
     title: "ACM MK23",
     category: "VEHÍCULOS",
     author: "ACM_Achilles",
