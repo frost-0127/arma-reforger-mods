@@ -1,6 +1,17 @@
 // Catálogo FROST MODS. Usa enlaces de la Workshop oficial de Arma Reforger.
 window.MODS = [
   {
+    title: "ACM BMP-3",
+    category: "VEHÍCULOS",
+    author: "ACM_Achilles",
+    description: "Vehículo de combate de infantería sobre orugas. Combina transporte de tropas con apoyo de fuego para operaciones mecanizadas y misiones de armas combinadas.",
+    image: "https://ar-gcp-cdn.bistudio.com/image/9619/e779f3a314d0ae80c52a2b772c8a2a3f14eccb209da89ec192a1f0187a5f/203210.jpg",
+    workshop: "https://reforger.armaplatform.com/workshop/6B0C72FBCB0166AD-ACMBMP-3",
+    tested: false,
+    date: "2026-12-19",
+    tags: ["BMP-3", "vehículo blindado", "orugas", "infantería mecanizada", "ACM"]
+  },
+  {
     title: "ACM HMMWV Tracks",
     category: "VEHÍCULOS",
     author: "Autor no indicado",
