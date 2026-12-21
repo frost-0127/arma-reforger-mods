@@ -5,7 +5,7 @@ window.MODS = [
     category: "AERONAVES",
     author: "Autor no confirmado",
     description: "Aeronave furtiva B-2 Spirit para Arma Reforger. Consulta la ficha oficial de Workshop para conocer sus características y requisitos.",
-    image: "",
+    image: "https://ar-gcp-cdn.bistudio.com/image/b520/1bfc12e95033b911c55ce969e99fedbfa74f7d9f8ea8bda3f1bad6a48b65/156598.jpg",
     workshop: "https://reforger.armaplatform.com/workshop/6BB5803AA1E87B9F-ACMB-2Spirit",
     tested: false,
     date: "2026-12-20",
