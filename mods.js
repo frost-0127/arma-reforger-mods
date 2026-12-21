@@ -1,6 +1,17 @@
 // Catálogo FROST MODS. Usa enlaces de la Workshop oficial de Arma Reforger.
 window.MODS = [
   {
+    title: "ACM B-2 Spirit",
+    category: "AERONAVES",
+    author: "Autor no confirmado",
+    description: "Aeronave furtiva B-2 Spirit para Arma Reforger. Consulta la ficha oficial de Workshop para conocer sus características y requisitos.",
+    image: "",
+    workshop: "https://reforger.armaplatform.com/workshop/6BB5803AA1E87B9F-ACMB-2Spirit",
+    tested: false,
+    date: "2026-12-20",
+    tags: ["B-2 Spirit", "aeronave", "aviación", "ACM"]
+  },
+  {
     title: "ACM BMP-3",
     category: "VEHÍCULOS",
     author: "ACM_Achilles",
