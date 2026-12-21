@@ -27,7 +27,7 @@ window.MODS = [
     category: "VEHÍCULOS",
     author: "Autor no indicado",
     description: "Variante del HMMWV equipada con orugas. Consulta la ficha oficial de Workshop para conocer sus detalles y características.",
-    image: "",
+    image: "https://ar-gcp-cdn.bistudio.com/image/b520/1bfc12e95033b911c55ce969e99fedbfa74f7d9f8ea8bda3f1bad6a48b65/156598.jpg",
     workshop: "https://reforger.armaplatform.com/workshop/5183079D8DB197BF-ACMHMMWVTracks",
     tested: false,
     date: "2026-12-17",
