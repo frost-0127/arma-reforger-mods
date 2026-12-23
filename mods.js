@@ -1,6 +1,17 @@
 // Catálogo FROST MODS. Usa enlaces de la Workshop oficial de Arma Reforger.
 window.MODS = [
   {
+    title: "ACM AH-64",
+    category: "AERONAVES",
+    author: "Autor no indicado",
+    description: "Helicóptero de ataque ACM AH-64 para Arma Reforger. Consulta la ficha oficial de Workshop para conocer sus características y requisitos.",
+    image: "https://ar-gcp-cdn.bistudio.com/image/08d9/0bc20149124c79a6cf91fc494502c615bfd2d9880ee2a64766128e797b67/179484.jpg",
+    workshop: "https://reforger.armaplatform.com/workshop/65BF00A604024DFD-ACMAH-64",
+    tested: false,
+    date: "2026-12-22",
+    tags: ["AH-64", "helicóptero", "aviación", "ACM"]
+  },
+  {
     title: "ACM B-2 Spirit",
     category: "AERONAVES",
     author: "Autor no confirmado",
