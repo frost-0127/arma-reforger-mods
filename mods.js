@@ -1,6 +1,17 @@
 // Catálogo FROST MODS. Usa enlaces de la Workshop oficial de Arma Reforger.
 window.MODS = [
   {
+    title: "ACM M1A1 Abrams",
+    category: "VEHÍCULOS",
+    author: "Autor no indicado",
+    description: "Tanque de combate principal ACM M1A1 Abrams para Arma Reforger. Consulta la ficha oficial de Workshop para conocer sus características y requisitos.",
+    image: "https://ar-gcp-cdn.bistudio.com/image/9699/df9a494586fdcd022d6a8088f5dd13cc853c95e2830e9cf299033f2f8f36/178564.jpg",
+    workshop: "https://reforger.armaplatform.com/workshop/6B33165382C1BA95-ACMM1A1Abrams",
+    tested: false,
+    date: "2026-12-26",
+    tags: ["M1A1 Abrams", "tanque", "blindado", "ACM"]
+  },
+  {
     title: "ACM T-90",
     category: "VEHÍCULOS",
     author: "Autor no indicado",
