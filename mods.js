@@ -1,6 +1,17 @@
 // Catálogo FROST MODS. Usa enlaces de la Workshop oficial de Arma Reforger.
 window.MODS = [
   {
+    title: "ACM T-90",
+    category: "VEHÍCULOS",
+    author: "Autor no indicado",
+    description: "Tanque de combate principal ACM T-90 para Arma Reforger. Consulta la ficha oficial de Workshop para conocer sus características y requisitos.",
+    image: "https://ar-gcp-cdn.bistudio.com/image/1d5e/ab89703fb96e34b9d16a3a47724136fab5b8f1284421241a0e337d57186a/137217.jpg",
+    workshop: "https://reforger.armaplatform.com/workshop/6B2EB474079A4119-ACMT-90",
+    tested: false,
+    date: "2026-12-26",
+    tags: ["T-90", "tanque", "blindado", "ACM"]
+  },
+  {
     title: "ACM AH-64",
     category: "AERONAVES",
     author: "Autor no indicado",
