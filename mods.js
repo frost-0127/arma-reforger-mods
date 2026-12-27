@@ -1,6 +1,17 @@
 // Catálogo FROST MODS. Usa enlaces de la Workshop oficial de Arma Reforger.
 window.MODS = [
   {
+    title: "ACM USS Abraham Lincoln CVN-72",
+    category: "VEHÍCULOS",
+    author: "Autor no indicado",
+    description: "Portaaviones USS Abraham Lincoln (CVN-72) para Arma Reforger. Consulta la ficha oficial de Workshop para conocer sus características y requisitos.",
+    image: "",
+    workshop: "https://reforger.armaplatform.com/workshop/6B2EF565CC594282-ACMUSSAbrahamLincolnCVN-72",
+    tested: false,
+    date: "2026-12-26",
+    tags: ["USS Abraham Lincoln", "CVN-72", "portaaviones", "naval", "ACM"]
+  },
+  {
     title: "ACM M1A1 Abrams",
     category: "VEHÍCULOS",
     author: "Autor no indicado",
