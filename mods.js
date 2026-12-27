@@ -4,6 +4,17 @@ window.MODS = [
     title: "ACM USS Abraham Lincoln CVN-72",
     category: "VEHÍCULOS",
     author: "Autor no indicado",
+    description: "Portaaviones USS Abraham Lincoln (CVN-72) de ACM para Arma Reforger. Consulta la ficha oficial de Workshop para conocer sus características y requisitos.",
+    image: "https://ar-gcp-cdn.bistudio.com/image/a3fe/6cd444c0168288b22f3083fefec02f4411af83b7aab111a700ed8598403f/179201.jpg",
+    workshop: "https://reforger.armaplatform.com/workshop/6B2EF565CC594282-ACMUSSAbrahamLincolnCVN-72",
+    tested: false,
+    date: "2026-12-26",
+    tags: ["USS Abraham Lincoln", "CVN-72", "portaaviones", "naval", "ACM"]
+  },
+  {
+    title: "ACM USS Abraham Lincoln CVN-72",
+    category: "VEHÍCULOS",
+    author: "Autor no indicado",
     description: "Portaaviones USS Abraham Lincoln (CVN-72) para Arma Reforger. Consulta la ficha oficial de Workshop para conocer sus características y requisitos.",
     image: "",
     workshop: "https://reforger.armaplatform.com/workshop/6B2EF565CC594282-ACMUSSAbrahamLincolnCVN-72",
