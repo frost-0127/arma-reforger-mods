@@ -1,6 +1,17 @@
 // Catálogo FROST MODS. Usa enlaces de la Workshop oficial de Arma Reforger.
 window.MODS = [
   {
+    title: "ACM AC-130J Ghostrider",
+    category: "AERONAVES",
+    author: "Autor no indicado",
+    description: "Avión de apoyo aéreo AC-130J Ghostrider de ACM para Arma Reforger. Consulta la ficha oficial de Workshop para conocer sus características y requisitos.",
+    image: "https://ar-gcp-cdn.bistudio.com/image/6e5a/f07b503ba01247a8301f29606663cd00f1f400f07d7a3f2d6c2da576774e/131899.jpg",
+    workshop: "https://reforger.armaplatform.com/workshop/A3BFB3AA2B925111-ACMAC-130JGhostrider",
+    tested: false,
+    date: "2026-12-29",
+    tags: ["AC-130J", "Ghostrider", "avión", "apoyo aéreo", "ACM"]
+  },
+  {
     title: "ACM USS Abraham Lincoln CVN-72",
     category: "VEHÍCULOS",
     author: "Autor no indicado",
