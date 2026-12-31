@@ -1,6 +1,17 @@
 // Catálogo FROST MODS. Usa enlaces de la Workshop oficial de Arma Reforger.
 window.MODS = [
   {
+    title: "Hubert Parachutes",
+    category: "EQUIPAMIENTO",
+    author: "Hubert",
+    description: "Mod de paracaídas Hubert Parachutes para Arma Reforger. Consulta la ficha oficial de Workshop para conocer sus características y requisitos.",
+    image: "https://ar-gcp-cdn.bistudio.com/image/aa20/3c1c0f4b6c632c212ebe4c3517f2b6a67435d782d3aac1b4b5128378df5e/120869.jpg",
+    workshop: "https://reforger.armaplatform.com/workshop/C0A126122026FA19-HubertParachutes",
+    tested: false,
+    date: "2026-12-30",
+    tags: ["paracaídas", "paracaidismo", "equipamiento"]
+  },
+  {
     title: "ACM AC-130J Ghostrider",
     category: "AERONAVES",
     author: "Autor no indicado",
