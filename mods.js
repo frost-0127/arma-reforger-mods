@@ -1,6 +1,17 @@
 // Catálogo FROST MODS. Usa enlaces de la Workshop oficial de Arma Reforger.
 window.MODS = [
   {
+    title: "ACM A400M Atlas",
+    category: "AERONAVES",
+    author: "Autor no indicado",
+    description: "Avión de transporte militar ACM A400M Atlas para Arma Reforger. Consulta la ficha oficial de Workshop para conocer sus características y requisitos.",
+    image: "https://ar-gcp-cdn.bistudio.com/image/8a19/55a6442c5e57be43ce8197ae4b7c3ae29d1498ae4e1689e196f0987bf29c/142012.jpg",
+    workshop: "https://reforger.armaplatform.com/workshop/5887B6B7A6970C63-ACMA400MAtlas",
+    tested: false,
+    date: "2027-01-01",
+    tags: ["A400M", "Atlas", "avión de transporte", "aviación", "ACM"]
+  },
+  {
     title: "Hubert Parachutes",
     category: "EQUIPAMIENTO",
     author: "Hubert",
